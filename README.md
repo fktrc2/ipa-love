@@ -12,20 +12,20 @@
 [![Последняя версия](https://img.shields.io/github/v/release/fktrc2/ipa-love?style=for-the-badge&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=E0354B)](https://github.com/fktrc2/ipa-love/releases/latest)
 ![Windows](https://img.shields.io/badge/Windows_10%2F11-x64-0078D4?style=for-the-badge&logo=windows11&logoColor=white)
 ![macOS](https://img.shields.io/badge/macOS_11%2B-Apple_Silicon-111111?style=for-the-badge&logo=apple&logoColor=white)
-[![Скачали](https://img.shields.io/github/downloads/fktrc2/ipa-love/total?style=for-the-badge&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B0%D0%BB%D0%B8&color=2EA44F&v=2)](https://github.com/fktrc2/ipa-love/releases)
+[![Скачали](https://img.shields.io/github/downloads/fktrc2/ipa-love/total?style=for-the-badge&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B0%D0%BB%D0%B8&color=2EA44F&v=3)](https://github.com/fktrc2/ipa-love/releases)
 
 </div>
 
 ---
 
-## Скачать IPA LOVE 1.0.0
+## Скачать IPA LOVE 1.0.1
 
 | Платформа | Файл | Размер | Загрузка |
 |:--|:--|--:|:--|
-| **Windows 10/11** · x64 | `IPA-LOVE-1.0.0-windows-x64.exe` | 92 МБ | **[Скачать](https://github.com/fktrc2/ipa-love/releases/download/v1.0.0/IPA-LOVE-1.0.0-windows-x64.exe)** |
-| **macOS 11+** · Apple Silicon | `IPA-LOVE-1.0.0-macos-arm64.zip` | 60 МБ | **[Скачать](https://github.com/fktrc2/ipa-love/releases/download/v1.0.0/IPA-LOVE-1.0.0-macos-arm64.zip)** |
+| **Windows 10/11** · x64 | `IPA-LOVE-1.0.1-windows-x64.exe` | 92 МБ | **[Скачать](https://github.com/fktrc2/ipa-love/releases/download/v1.0.1/IPA-LOVE-1.0.1-windows-x64.exe)** |
+| **macOS 11+** · Apple Silicon | `IPA-LOVE-1.0.1-macos-arm64.zip` | 60 МБ | **[Скачать](https://github.com/fktrc2/ipa-love/releases/download/v1.0.1/IPA-LOVE-1.0.1-macos-arm64.zip)** |
 
-Контрольные суммы SHA-256 — в файле [`SHA256SUMS.txt`](https://github.com/fktrc2/ipa-love/releases/download/v1.0.0/SHA256SUMS.txt) и в описании релиза.
+Контрольные суммы SHA-256 — в файле [`SHA256SUMS.txt`](https://github.com/fktrc2/ipa-love/releases/download/v1.0.1/SHA256SUMS.txt) и в описании релиза.
 
 > [!IMPORTANT]
 > macOS-сборка работает **только на Apple Silicon** (M1/M2/M3/M4). Версии для Intel Mac нет.
@@ -36,6 +36,7 @@
 ## Возможности
 
 - Вход в **Apple Account** с поддержкой двухфакторной аутентификации и нескольких сохранённых сеансов.
+- Понятные причины ошибок входа: пароль, 2FA, блокировка или временная ошибка Apple.
 - **Поиск приложений в App Store** и установка IPA на подключённый iPhone или iPad по USB.
 - **История покупок** Apple Account: перенос приложений на новый iPhone и пакетная установка.
 - **Сравнение** установленных на устройстве приложений с покупками и списком обновлений.
@@ -72,14 +73,14 @@
 
 ### Windows 10/11 (x64)
 
-1. Скачайте `IPA-LOVE-1.0.0-windows-x64.exe` и запустите его.
+1. Скачайте `IPA-LOVE-1.0.1-windows-x64.exe` и запустите его.
 2. Если появилось окно SmartScreen: **«Подробнее» → «Выполнить в любом случае»**.
 3. Подключите iPhone или iPad кабелем, разблокируйте его и нажмите **«Доверять»** на устройстве.
 4. На компьютере должен быть установлен **Microsoft Edge WebView2 Runtime** (в Windows 10/11 он обычно уже есть).
 
 ### macOS 11+ (Apple Silicon)
 
-1. Скачайте `IPA-LOVE-1.0.0-macos-arm64.zip`, распакуйте архив.
+1. Скачайте `IPA-LOVE-1.0.1-macos-arm64.zip`, распакуйте архив.
 2. Перетащите **IPA LOVE.app** в папку **«Программы»**.
 3. Первый запуск: правый клик по приложению → **«Открыть»** → **«Открыть»**.
 4. Если macOS сообщает, что приложение «повреждено», выполните в Терминале:
@@ -107,6 +108,7 @@
 
 | Версия | Дата | Windows | macOS |
 |:--|:--|:--:|:--:|
+| [1.0.1](https://github.com/fktrc2/ipa-love/releases/tag/v1.0.1) | 06.12.2026 | x64 | Apple Silicon |
 | [1.0.0](https://github.com/fktrc2/ipa-love/releases/tag/v1.0.0) | 15.11.2026 | x64 | Apple Silicon |
 
 Полный список изменений — в [CHANGELOG.md](CHANGELOG.md). Скачать любую версию можно в разделе [Releases](https://github.com/fktrc2/ipa-love/releases).
@@ -122,7 +124,7 @@
 Нет. IPA LOVE работает с вашим Apple Account и вашими покупками, не обходит DRM и не даёт доступа к чужим приложениям.
 
 **Почему нет версии для Intel Mac?**
-Приложение собирается и тестируется на Apple Silicon. Сборка для Intel в 1.0.0 не поддерживается.
+Приложение собирается и тестируется на Apple Silicon. Сборки для Intel нет.
 
 **Где исходный код?**
 В этом репозитории публикуются только готовые сборки. IPA LOVE распространяется по GNU GPL v3 — порядок получения исходного кода описан в [SOURCE_OFFER.md](SOURCE_OFFER.md).
